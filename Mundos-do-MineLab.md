@@ -16,16 +16,16 @@ O Lobby é seguro, sem mobs ou perigos, e serve como um ponto de preparação pa
 
 ---
 
-### 🛡️ Superfície
+### 🏞️ Superfície
 
 A **Superfície** é o mundo clássico do Minecraft, onde você pode explorar, interagir e construir sua base.
 
 Na Superfície, você pode:
 
 - 👤 **Jogar com amigos** e explorar juntos;
-- 💰 **Descobrir novas regiões** e vilarejos personalizados;
-- 🔥 **Construir e proteger sua base**;
-- ⚒️ **Coletar recursos** e evoluir sua economia e progresso.
+- 🌳 **Descobrir novas regiões** e vilarejos personalizados;
+- ⚒️ **Construir e proteger sua base**;
+- 💎 **Coletar recursos** e evoluir sua economia e progresso.
 
 A Superfície é o lugar ideal para novos jogadores, com muitas possibilidades de exploração e construção.
 
