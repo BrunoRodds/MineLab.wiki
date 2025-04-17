@@ -6,7 +6,7 @@ Para acessar o **Nether**, siga o caminho exclusivo dentro do Lobby — o portal
 
 ---
 
-### ⏱️ NPCs com Recompensas Temporárias
+### ⏱️ Recompensas Temporárias
 
 Esses personagens distribuem itens ou moedas a cada 6 horas. Basta interagir com eles para receber sua recompensa:
 
