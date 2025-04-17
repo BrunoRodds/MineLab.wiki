@@ -36,9 +36,9 @@ Ela é parte essencial da experiência, trazendo elementos visuais exclusivos do
 
 ---
 
-## 🔗 Leia Também
+## 🔗 Confira Também
 
-Quer explorar mais? Saiba tudo sobre o nosso [🌍 Lobby e os Mundos](mundos.md).
+- [🌍 Lobby e os Mundos](https://github.com/BrunoRodds/MineLab/wiki/Mundos-do-MineLab) do MineLab.
 
 ---
 
