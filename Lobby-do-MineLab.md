@@ -35,7 +35,7 @@ Esses personagens distribuem itens ou moedas a cada 6 horas. Basta interagir com
 Esses personagens estão relacionados a sistemas do servidor e podem ser encontrados dentro da área de acesso ao Nether, via Lobby:
 
 - **🐸 Toad** – Oferece **molduras de quadros 1x1**.  
-- **🐱 Gato da Minerva** – Oferece **molduras de quadros 2x2**.  
+- **🐱 Salem** – Oferece **molduras de quadros 2x1 e 1x2**.  
 - **🦊 Raposa** – Oferece o **Manual de Loja** e o **Ovo de Loja**.
 
 ---
