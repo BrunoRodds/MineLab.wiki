@@ -1,8 +1,4 @@
-## 🌍 Mundos do MineLab
-
----
-
-## 🛡️ Lobby
+# 🛡️ Lobby
 
 Ao entrar no servidor, você será levado ao **Lobby**, o centro de organização do MineLab.
 
@@ -16,7 +12,7 @@ O Lobby é seguro, sem mobs ou perigos, e serve como um ponto de preparação pa
 
 ---
 
-### 🏞️ Superfície
+# 🏞️ Superfície
 
 A **Superfície** é o mundo clássico do Minecraft, onde você pode explorar, interagir e construir sua base.
 
@@ -33,7 +29,7 @@ A Superfície é o lugar ideal para novos jogadores, com muitas possibilidades d
 
 ---
 
-### 🔥 Nether
+# 🔥 Nether
 
 O **Nether** no MineLab é como o mundo infernal clássico do Minecraft, mas com uma característica única: ele **reseta a cada 8 horas**, criando uma nova seed cheia de novas aventuras.
 
@@ -48,6 +44,6 @@ O Nether oferece um desafio constante e, com o reset a cada 8 horas, novas oport
 
 ---
 
-### 🌌 O Fim
+# 🌌 O Fim
 
 O **The End** no MineLab está atualmente desativado no Servidor. Acompanhe as atualizações do [Elixir lab](https://discord.gg/elixirlab)
