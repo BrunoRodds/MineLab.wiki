@@ -2,6 +2,8 @@ O **Lobby** é o ponto de partida do MineLab — uma área segura, sem monstros,
 
 Além de ser o acesso principal para outros mundos como a Superfície e o Nether, o Lobby também é lar de vários **NPCs especiais** que oferecem **recompensas a cada 6 horas**, apenas ao interagir com eles.
 
+Para acessar o **Nether**, siga o caminho exclusivo dentro do Lobby — o portal tradicional está desativado na [Superfície](https://github.com/BrunoRodds/MineLab/wiki/Mundos-do-MineLab#%EF%B8%8F-superfície).
+
 ---
 
 ### ⏱️ NPCs com Recompensas Temporárias
@@ -30,9 +32,9 @@ Esses personagens distribuem itens ou moedas a cada 6 horas. Basta interagir com
 
 ---
 
-### 🛠️ NPCs Úteis no Nether
+### 🛠️ Animais Úteis no Lobby
 
-Esses personagens estão relacionados a sistemas do servidor e podem ser encontrados dentro da área de acesso ao Nether, via Lobby:
+Esses animais ofertam itens valiosos e podem ser encontrados dentro da área de acesso do Lobby:
 
 - **🐸 Toad** – Oferece **molduras de quadros 1x1**.  
 - **🐱 Salem** – Oferece **molduras de quadros 2x1 e 1x2**.  
