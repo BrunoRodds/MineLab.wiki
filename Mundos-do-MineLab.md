@@ -8,9 +8,9 @@ Ao entrar no servidor, você será levado ao **Lobby**, o centro de organizaçã
 
 No Lobby, você pode:
 
-- 👤 **Interagir com NPCs** para dicas, comandos e funções especiais;
-- 💰 **Comprar e vender itens** nas lojas personalizadas;
-- 🔥 **Acessar o Nether**, através de um caminho exclusivo no Lobby.
+- 👤 `Interagir com NPCs valiosos`
+- 💰 `Comprar e vender seus itens`
+- 🔥 `Acessar diretamente o Nether`
 
 O Lobby é seguro, sem mobs ou perigos, e serve como um ponto de preparação para os outros mundos.
 
@@ -22,10 +22,10 @@ A **Superfície** é o mundo clássico do Minecraft, onde você pode explorar, i
 
 Na Superfície, você pode:
 
-- 👤 **Jogar com amigos** e explorar juntos;
-- 🌳 **Descobrir novas regiões** e vilarejos personalizados;
-- ⚒️ **Construir e proteger sua base**;
-- 💎 **Coletar recursos** e evoluir sua economia e progresso.
+- 👤 `Jogar com seus amigos`
+- 🌳 `Descobrir novas regiões`
+- ⚒️ `Construir e proteger bases`
+- 💎 `Coletar recursos preciosos`
 
 A Superfície é o lugar ideal para novos jogadores, com muitas possibilidades de exploração e construção.
 
@@ -41,10 +41,10 @@ O **Nether** no MineLab é como o mundo infernal clássico do Minecraft, mas com
 
 No Nether, você pode:
 
-- 💥 **Explorar fortalezas** e estruturas perigosas, geradas a cada reset;
-- 👹 **Enfrentar mobs hostis**, como Ghasts, Blazes e Magma Cubes;
-- 🔨 **Coletar recursos raros**, como Nether Quartz e Blaze Powder, para seu progresso;
-- 🧭 **Desafiar o ambiente** repleto de lava, cavernas e perigo a cada passo.
+- 💥 `Explorar fortalezas`
+- 👹 `Enfrentar mobs hostis`
+- 🔨 `Coletar recursos raros`
+- 🧭 `Desafiar o ambiente`
 
 O Nether oferece um desafio constante e, com o reset a cada 8 horas, novas oportunidades de exploração sempre surgem!
 
