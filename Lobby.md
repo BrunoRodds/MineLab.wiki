@@ -23,11 +23,11 @@ Esses personagens distribuem itens ou moedas a cada 6 horas. Basta interagir com
   *(Variação de 2 a 6 unidades)*
 
 - **🔥 Blaze**  
-  Itens do Nether: `Fungo Carmesim, Verruga do Nether, Pérola do Fim, Quartzo, Vara Incandescente, etc.`  
+  Itens do Nether: `Fungo Carmesim, Fungo do Nether, Pérola do Fim, Quartzo e Vara Incandescente.`  
   *(Variação de 2 a 6 unidades)*
 
 - **🧪 Minerva**  
-  Ingredientes raros: `Ovo, Redstone, Glowstone, Gunpowder, Olho de Aranha, Cogumelos, etc.`  
+  Ingredientes raros: `Ovo, Redstone, Glowstone, Gunpowder, Olho de Aranha e Cogumelos.`  
   *(Variação de 2 a 6 unidades)*
 
 ---
@@ -36,9 +36,9 @@ Esses personagens distribuem itens ou moedas a cada 6 horas. Basta interagir com
 
 Esses personagens estão relacionados a sistemas do servidor e podem ser encontrados dentro da área de acesso ao Nether, via Lobby:
 
-- **🐸 Toad** – Entrega **molduras de loja 1x1**.  
-- **🐱 Gato da Minerva** – Oferece **molduras de loja 2x2**.  
-- **🦊 Raposa** – Fornece o **Manual de Loja** e o **Ovo de Loja**.
+- **🐸 Toad** – Oferece **molduras de quadros 1x1**.  
+- **🐱 Gato da Minerva** – Oferece **molduras de quadros 2x2**.  
+- **🦊 Raposa** – Oferece o **Manual de Loja** e o **Ovo de Loja**.
 
 ---
 
