@@ -30,3 +30,22 @@ Na Superfície, você pode:
 A Superfície é o lugar ideal para novos jogadores, com muitas possibilidades de exploração e construção.
 
 - ⚠️ **A região da Superfície é limitada a 5.000 blocos do ponto de spawn. Não ultrapasse essa área.**
+
+Claro! Vou deixar o capítulo do **Nether** com a mesma temática e estilo que você usou para o Lobby e a Superfície:
+
+---
+
+### 🔥 Nether
+
+O **Nether** no MineLab é como o mundo infernal clássico do Minecraft, mas com uma característica única: ele **reseta a cada 8 horas**, criando uma nova seed cheia de novas aventuras.
+
+No Nether, você pode:
+
+- 💥 **Explorar fortalezas** e estruturas perigosas, geradas a cada reset;
+- 👹 **Enfrentar mobs hostis**, como Ghasts, Blazes e Magma Cubes;
+- 🔨 **Coletar recursos raros**, como Nether Quartz e Blaze Powder, para seu progresso;
+- 🧭 **Desafiar o ambiente** repleto de lava, cavernas e perigo a cada passo.
+
+O Nether oferece um desafio constante e, com o reset a cada 8 horas, novas oportunidades de exploração sempre surgem!
+
+---
