@@ -2,7 +2,7 @@
 
 ---
 
-### 🛡️ Lobby
+## 🛡️ Lobby
 
 Ao entrar no servidor, você será levado ao **Lobby**, o centro de organização do MineLab.
 
