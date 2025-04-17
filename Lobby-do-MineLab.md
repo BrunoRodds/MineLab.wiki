@@ -1,5 +1,3 @@
-## 🛡️ Lobby
-
 O **Lobby** é o ponto de partida do MineLab — uma área segura, sem monstros, onde você pode se preparar, se informar e encontrar personagens únicos.
 
 Além de ser o acesso principal para outros mundos como a Superfície e o Nether, o Lobby também é lar de vários **NPCs especiais** que oferecem **recompensas a cada 6 horas**, apenas ao interagir com eles.
