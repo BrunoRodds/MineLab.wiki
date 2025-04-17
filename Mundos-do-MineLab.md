@@ -1,3 +1,6 @@
+⠀
+⠀
+
 ## 🛡️ Lobby
 
 Ao entrar no servidor, você será levado ao **Lobby**, o centro de organização do MineLab.
@@ -10,6 +13,7 @@ No Lobby, você pode:
 
 O Lobby é seguro, sem mobs ou perigos, e serve como um ponto de preparação para os outros mundos.
 
+⠀
 ⠀
 
 ## 🏞️ Superfície
@@ -28,6 +32,7 @@ A Superfície é o lugar ideal para novos jogadores, com muitas possibilidades d
 `⚠️ A região da Superfície é limitada a 5.000 blocos do ponto de spawn. Não ultrapasse essa área.`
 
 ⠀
+⠀
 
 ## 🔥 Nether
 
@@ -42,6 +47,7 @@ No Nether, você pode:
 
 O Nether oferece um desafio constante e, com o reset a cada 8 horas, novas oportunidades de exploração sempre surgem!
 
+⠀
 ⠀
 
 ## 🌌 O Fim
