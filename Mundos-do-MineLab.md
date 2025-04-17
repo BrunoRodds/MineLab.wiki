@@ -51,4 +51,3 @@ O Nether oferece um desafio constante e, com o reset a cada 8 horas, novas oport
 ### 🌌 O Fim
 
 O **The End** no MineLab está atualmente desativado no Servidor. Acompanhe as atualizações do [Elixir lab](https://discord.gg/elixirlab)
----
