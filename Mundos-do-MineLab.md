@@ -29,9 +29,7 @@ Na Superfície, você pode:
 
 A Superfície é o lugar ideal para novos jogadores, com muitas possibilidades de exploração e construção.
 
-- ⚠️ **A região da Superfície é limitada a 5.000 blocos do ponto de spawn. Não ultrapasse essa área.**
-
-Claro! Vou deixar o capítulo do **Nether** com a mesma temática e estilo que você usou para o Lobby e a Superfície:
+`⚠️ A região da Superfície é limitada a 5.000 blocos do ponto de spawn. Não ultrapasse essa área.`
 
 ---
 
